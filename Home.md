@@ -2,8 +2,6 @@ Welcome to the UMA wiki!
 
 # Github Branching Model
 
-http://www.umawiki.secretanorak.com/Github
-
 ## Main Branches
 
 _Never commit directly to these branches!_
