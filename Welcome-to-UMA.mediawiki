@@ -1,0 +1,32 @@
+=Welcome to the UMA community wiki=
+The [[Unity Multipurpose Avatar]] ([[UMA]]), is an open avatar creation framework, it provides both base code and example content to create avatars.
+
+==Getting UMA==
+
+Get it on the asset store: https://www.assetstore.unity3d.com/en/#!/content/35611
+
+or
+
+Git: https://github.com/umasteeringgroup/UMA
+
+== Working with UMA ==
+*[[Getting started]]
+*[[Basic concepts]]
+*[[Tutorials]]
+*[[3rd party integration]]
+*[[Content creation]]
+**[[Cloth]]
+
+== Latest news and updates ==
+After a long wait UMA 2.5 is finally available on the asset store!
+
+Some of the highlights in the new version:
+*DynamicCharacterAvatar - advanced avatar and clothing system
+**Loading from Asset Bundles and Resources
+**Parameterized DNA for Races
+**Placed UMA representation in Edit mode
+*Upgraded base avatars
+*Unity 5.5 compatibility
+*Alpha Cutout system
+
+[[Release notes]]
