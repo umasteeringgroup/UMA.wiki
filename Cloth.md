@@ -21,6 +21,7 @@ Currently, the "Slot Mesh" field will not accept your scene placed mesh, but you
 <img width="460" alt="SlotWithClothRenderer" src="https://github.com/user-attachments/assets/7b66bba6-0390-4531-af62-9580b858e5ab">
 
 You will probably need to add colliders to your character so the cloth correctly collides (Maybe not in some cases?) if so, add the "Physics Standard Recipe" or "Physics HD Recipe" recipes to the "Additional utility recipes" area of your DynamicCharacterAvatar:
+
 <img width="457" alt="addPhysics" src="https://github.com/user-attachments/assets/2e0744d1-6601-4ec9-bfc1-43e00ee72214">
 
 Don't forget to setup the physics layers - there's a helper object for that also called "CollisionMatrixFixer", but you will need to make sure this works with your project, and adjust the layers as needed.
