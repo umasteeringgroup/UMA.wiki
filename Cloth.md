@@ -26,6 +26,12 @@ You will probably need to add colliders to your character so the cloth correctly
 
 Don't forget to setup the physics layers - there's a helper object for that also called "CollisionMatrixFixer", but you will need to make sure this works with your project, and adjust the layers as needed.
 
+The default physics layers for UMA are as follows:
+
+		static int _defaultRagdollLayer = 8;
+		static int _noCollisionLayer = 10;
+
+
 
 
 
