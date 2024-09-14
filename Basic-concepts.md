@@ -15,3 +15,5 @@
 *[[Wardrobe]]
 
 *[[Shared color]]
+
+*[[Cloth]]
