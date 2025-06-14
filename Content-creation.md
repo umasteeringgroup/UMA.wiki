@@ -100,18 +100,19 @@ For dresses or armor, simply projecting those values might not be enough, and sk
 _Male jeans skinning and male base mesh skinning. Skinning Data has been projected with _
 _Blender Transfer weights tool_ 
  
-3D software 
+## 3D software 
 Blender is the UMA standard content creation software, because it´s open source and accessible for all developers. Being the standard means I´ll provide most of the 3d tutorials on this specific application but keep in mind most of the available software has a set of tools to handle what I´m doing in blender. 
-Blender 4.X Export 
+### Blender 4.X Export 
 Previous versions of blender required your UMA rig to be rotated 180 degrees. This is no longer required. If your rig is 180 degrees (ie, looking at the “front view” shows the back of the player), then that rotation should be removed. This will usually require you to rotate all the meshes as well (but not in every case). 
 Exporting from Blender 4.X requires you to set the “forward axis” as “Z forward” and “Up Axis” as “Y Up”. In addition, you must change the Armature settings, Primary Bone Axis should be “X Axis” and the Secondary Bone Axis should be “-Y Axis”, and Apply Scalings should be “FBX All”.  The asset will not need to be scaled in the import settings in Unity. 
 It´s very important when exporting content being sure that the transforms are all applied – that position, rotation and scale are normalized, this means you need to bake all those into vertices position. Select all meshes / rigs you want to export. To do this, go into object mode, and select all meshes and the rig you want to export, and choose Object/Transforms/Apply All. 
 If you are creating a new race, or adding bones to an existing rig (like for a ponytail) You should also make sure that the bones are normalized. To do this, go into pose mode, select all the bones, and use ‘Apply pose as rest pose’.
 You usually don´t need to include animations when exporting clothes and accessories, but it´s important that the rig is exported along with the mesh for your content – otherwise, Unity will not create a SkinnedMeshRenderer on import, and this is required.
+![image](https://github.com/user-attachments/assets/7bed0f15-03b1-4ffd-a91d-e89deba24704)
 
   
  
-3dsmax Export 
+### 3dsmax Export 
 Importing files: 3dsMax files are available in the GitHub content link posted above. We recommend using Blender whenever possible.
 3ds max provides modifier “skin wrap” as a solution for copying skinning data between UMA base mesh and your own content. 
 Exporting files: The same warning I´ve provided for blender users apply here too: It´s very important when exporting content being sure both it´s position, rotation and scale are normalized. It´s possible to adjust mesh pivot using the “Affect Pivot Only” button. There´s a specific adjusts required when creating your own content, the Z rotation value of the mesh should be set to 180 degrees, this is usually done entering Affect Pivot Only mode and rotating the pivot itself. 
@@ -119,7 +120,10 @@ When exporting the fbx files, you need to have both your content mesh and rig se
 “automatic” and “Up Axis” need to be set to “Z up”. 
  
  
+![image](https://github.com/user-attachments/assets/775fd30e-d403-4e79-8b9f-0d50e716aebf)
+
  
-Maya Export 
+### Maya Export 
 Exporting files: The same warning I´ve provided for blender users apply here too: It´s very important when exporting content being sure both its position, rotation and scale are normalized.  
-In Maya then make sure that you have your bones should be oriented in Maya World axis default Y-Up and not as Blender which use Z-Up, if so, all you need then is to rotate Root -90 on X and then save the maya file (do not use FBX).
+In Maya then make sure that you have your bones oriented in Maya World axis default Y-Up, and not as Blender which use Z-Up, if so, all you need then is to rotate Root -90 on X and then save the maya file (do not use FBX).
+![image](https://github.com/user-attachments/assets/bc7ace7a-9056-4d24-bef8-72a08f4d3076)
